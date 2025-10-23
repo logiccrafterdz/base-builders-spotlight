@@ -1,0 +1,10 @@
+# Base Builders Spotlight — Community Directory
+# Format: name, github, category, description, builder (Farcaster handle)
+
+- name: Base Gas Estimator CLI
+  github: https://github.com/logiccrafterdz/Base-Gas-Estimator-CLI
+  category: Developer Tools
+  description: Free CLI to estimate gas costs in ETH/USDC
+  builder: "@logiccrafterdz"
+
+# Add your project below 👇
